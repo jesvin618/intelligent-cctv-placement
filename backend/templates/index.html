@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>CCTV Camera Optimizer</title>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Intelligent CCTV Placement Optimization</h2>
+<div class="subtitle">Interactive Camera Simulation & Optimization System</div>
+
+<div class="main">
+
+<!-- PANEL -->
+<div class="panel">
+
+<input type="file" id="imageUpload">
+
+<button onclick="uploadImage()">Load Plan</button>
+
+<hr>
+
+<label>Camera Range</label>
+<input type="range" id="rangeSlider" min="50" max="300" value="150">
+
+<label>Field of View</label>
+<input type="range" id="fovSlider" min="30" max="180" value="90">
+
+<label>Target Coverage</label>
+<input type="range" id="coverageSlider" min="50" max="100" value="85">
+
+<hr>
+
+<button id="optimizeBtn">Start Optimization</button>
+
+<button onclick="resetCameras()">Reset Cameras</button>
+
+<button onclick="downloadResult()">Save Result</button>
+
+</div>
+
+<!-- SIMULATOR -->
+<div class="simulator">
+<canvas id="simCanvas"></canvas>
+</div>
+
+</div>
+
+<div class="footer">
+© Jesvin | Intelligent CCTV Camera Placement Optimization Project
+</div>
+
+</div>
+
+<script src="/static/js/simulator.js"></script>
+
+</body>
+</html>
